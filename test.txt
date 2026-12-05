@@ -1,0 +1,36 @@
+# 1. Module import errors (parseLibs)
+use
+use 123
+use fake_module, math, bad_lib
+use stdio,
+
+# 2. Variable declaration & type mismatch errors (parseVar)
+int 99 = 10
+int missingEquals 20
+int badInt = "not an int"
+float badFloat = 'c'
+char badChar = 123
+bool badBool = 3.14
+string badString = true
+
+# 3. Assignment & operator errors (parseAssign)
+x
+y = 10 +
+
+# 4. Write function errors (parseWrite)
+write "missing parens"
+writeln(10 + 20
+writef()
+
+# 5. Conditional & block errors (parseIf_ELSE_IF_ELSE / parseBlock)
+if {
+    writeln("missing condition")
+}
+
+if 10 == 10
+    writeln("missing opening brace")
+}
+
+# 6. Unterminated literals (Lexer)
+char brokenChar = 'ab'
+string brokenString = "never closed
